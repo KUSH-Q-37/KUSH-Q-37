@@ -5,7 +5,12 @@
 <img src="./assets/hero-banner.svg" alt="Kush Bhardwaj — Full-Stack Engineer and Data Systems Architect" width="100%" />
 
 <p align="center">
-  <a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3200&pause=1100&color=00FF33&center=true&vCenter=true&width=720&height=30&lines=Full-Stack+Developer+%40+VMHUB+LLP+%C2%B7+Noida;TypeScript+%C2%B7+Next.js+%C2%B7+NestJS+%C2%B7+PostgreSQL+%2B+pgvector;Building+WebGL+Experiences+%26+Automated+Data+Pipelines;B.Tech+Computer+Science+%2726+%C2%B7+GLA+University%2C+Mathura" alt="Animated role highlights" /></a>
+  <a href="https://readme-typing-svg.demolab.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3200&pause=1100&color=00FF33&center=true&vCenter=true&width=720&height=30&lines=Full-Stack+Developer+%40+VMHUB+LLP+%C2%B7+Noida;TypeScript+%C2%B7+Next.js+%C2%B7+NestJS+%C2%B7+PostgreSQL+%2B+pgvector;Building+WebGL+Experiences+%26+Automated+Data+Pipelines;B.Tech+Computer+Science+%2726+%C2%B7+GLA+University%2C+Mathura" />
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3200&pause=1100&color=15803D&center=true&vCenter=true&width=720&height=30&lines=Full-Stack+Developer+%40+VMHUB+LLP+%C2%B7+Noida;TypeScript+%C2%B7+Next.js+%C2%B7+NestJS+%C2%B7+PostgreSQL+%2B+pgvector;Building+WebGL+Experiences+%26+Automated+Data+Pipelines;B.Tech+Computer+Science+%2726+%C2%B7+GLA+University%2C+Mathura" alt="Animated role highlights" />
+    </picture>
+  </a>
 </p>
 
 <p align="center">
