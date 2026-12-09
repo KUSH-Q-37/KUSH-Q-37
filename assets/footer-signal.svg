@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" width="1200" height="84" role="img" aria-label="Kush Bhardwaj Profile Footer">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070908" />
+      <stop offset="50%" stop-color="#0C140F" />
+      <stop offset="100%" stop-color="#070908" />
+    </linearGradient>
+    <linearGradient id="footPulse" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="1180" y2="0">
+      <stop offset="0%" stop-color="#00FF33" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00FF33" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#00FF33" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, 'Cascadia Code', Consolas, monospace; }
+    @keyframes sweep {
+      0% { stroke-dashoffset: 1200; }
+      100% { stroke-dashoffset: -1200; }
+    }
+    .sweepLine { stroke-dasharray: 220 980; animation: sweep 5.5s linear infinite; }
+  </style>
+  <rect x="2" y="2" width="1196" height="80" rx="14" fill="url(#footBg)" stroke="#1E2922" stroke-width="1.5" />
+  <line x1="20" y1="2.5" x2="1180" y2="2.5" stroke="url(#footPulse)" stroke-width="2" />
+  <line x1="20" y1="2.5" x2="1180" y2="2.5" stroke="#00FF33" stroke-width="2.5" class="sweepLine" />
+  <text x="600" y="39" class="mono" font-size="13.5" font-weight="700" fill="#E4E4E7" text-anchor="middle" letter-spacing="1">
+    &lt;KUSH<tspan fill="#00FF33">/DEV</tspan>&gt;  //  CRAFTED WITH PRECISION  ·  VERIFIED IN PRODUCTION
+  </text>
+  <text x="600" y="61" class="mono" font-size="11" fill="#71717A" text-anchor="middle" letter-spacing="0.6">
+    NOIDA · MATHURA · GITHUB/KUSH-Q-37 · KUSH-BHARDWAJ.VERCEL.APP
+  </text>
+</svg>

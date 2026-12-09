@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 225" width="1200" height="225" role="img" aria-label="Career and Education Timeline — 2022 to Present">
+  <defs>
+    <linearGradient id="tlBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#080A09" />
+      <stop offset="100%" stop-color="#0B110D" />
+    </linearGradient>
+    <linearGradient id="traceGrad" gradientUnits="userSpaceOnUse" x1="150" y1="0" x2="1050" y2="0">
+      <stop offset="0%" stop-color="#3F3F46" />
+      <stop offset="65%" stop-color="#16A34A" />
+      <stop offset="100%" stop-color="#00FF33" />
+    </linearGradient>
+    <filter id="dotGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, 'Cascadia Code', Consolas, monospace; }
+    .sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+    @keyframes packetMove {
+      0% { stroke-dashoffset: 1000; }
+      100% { stroke-dashoffset: -1000; }
+    }
+    @keyframes ringPulse {
+      0%, 100% { r: 10; opacity: 0.9; }
+      50% { r: 16; opacity: 0.2; }
+    }
+    .packet { stroke-dasharray: 44 956; animation: packetMove 5s linear infinite; }
+    .activeRing { animation: ringPulse 2.2s ease-in-out infinite; }
+  </style>
+
+  <rect x="2" y="2" width="1196" height="221" rx="16" fill="url(#tlBg)" stroke="#1E2922" stroke-width="1.5" />
+
+  <!-- Header label -->
+  <text x="36" y="34" class="mono" font-size="12" font-weight="700" fill="#00FF33" letter-spacing="1.5">
+    // TRAJECTORY_TIMELINE (2022 → PRESENT)
+  </text>
+
+  <!-- Main horizontal trace -->
+  <line x1="150" y1="78" x2="1050" y2="78" stroke="url(#traceGrad)" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="150" y1="78" x2="1050" y2="78" stroke="#00FF33" stroke-width="3" class="packet" filter="url(#dotGlow)" />
+
+  <!-- Node 1: GLA University -->
+  <g transform="translate(150, 78)">
+    <circle cx="0" cy="0" r="8" fill="#0A0A0A" stroke="#71717A" stroke-width="2.5" />
+    <circle cx="0" cy="0" r="3" fill="#A1A1AA" />
+    <rect x="-112" y="24" width="224" height="98" rx="10" fill="#0E1210" stroke="#27272A" stroke-width="1" />
+    <text x="0" y="45" class="mono" font-size="11" font-weight="700" fill="#A1A1AA" text-anchor="middle">2022 – 2026</text>
+    <text x="0" y="67" class="sans" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">B.Tech Computer Science</text>
+    <text x="0" y="86" class="sans" font-size="12" fill="#9CA3AF" text-anchor="middle">GLA University, Mathura</text>
+    <text x="0" y="106" class="mono" font-size="10.5" fill="#71717A" text-anchor="middle">Algorithms · DBMS · OS · Nets</text>
+  </g>
+
+  <!-- Node 2: Internship Studio -->
+  <g transform="translate(450, 78)">
+    <circle cx="0" cy="0" r="8" fill="#0A0A0A" stroke="#16A34A" stroke-width="2.5" />
+    <circle cx="0" cy="0" r="3" fill="#4ADE80" />
+    <rect x="-112" y="24" width="224" height="98" rx="10" fill="#0E1210" stroke="#27272A" stroke-width="1" />
+    <text x="0" y="45" class="mono" font-size="11" font-weight="700" fill="#4ADE80" text-anchor="middle">JUN – JUL 2024</text>
+    <text x="0" y="67" class="sans" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Full-Stack Intern</text>
+    <text x="0" y="86" class="sans" font-size="12" fill="#9CA3AF" text-anchor="middle">Internship Studio (Remote)</text>
+    <text x="0" y="106" class="mono" font-size="10.5" fill="#71717A" text-anchor="middle">React · JS · E-Commerce UI</text>
+  </g>
+
+  <!-- Node 3: IntegraMind -->
+  <g transform="translate(750, 78)">
+    <circle cx="0" cy="0" r="8" fill="#0A0A0A" stroke="#22C55E" stroke-width="2.5" />
+    <circle cx="0" cy="0" r="3" fill="#86EFAC" />
+    <rect x="-112" y="24" width="224" height="98" rx="10" fill="#0E1210" stroke="#27272A" stroke-width="1" />
+    <text x="0" y="45" class="mono" font-size="11" font-weight="700" fill="#86EFAC" text-anchor="middle">2024 – 2025</text>
+    <text x="0" y="67" class="sans" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Full-Stack Training</text>
+    <text x="0" y="86" class="sans" font-size="12" fill="#9CA3AF" text-anchor="middle">IntegraMind · GLA Univ.</text>
+    <text x="0" y="106" class="mono" font-size="10.5" fill="#71717A" text-anchor="middle">React · Flask · MongoDB · JWT</text>
+  </g>
+
+  <!-- Node 4: VMHUB LLP (Active) -->
+  <g transform="translate(1050, 78)">
+    <circle cx="0" cy="0" r="11" fill="none" stroke="#00FF33" stroke-width="1.5" class="activeRing" />
+    <circle cx="0" cy="0" r="8.5" fill="#07190C" stroke="#00FF33" stroke-width="2.5" filter="url(#dotGlow)" />
+    <circle cx="0" cy="0" r="3.5" fill="#00FF33" />
+    <rect x="-116" y="24" width="232" height="98" rx="10" fill="#0B1910" stroke="#00FF33" stroke-opacity="0.65" stroke-width="1.3" />
+    <text x="0" y="45" class="mono" font-size="11" font-weight="700" fill="#00FF33" text-anchor="middle">JUL 2026 – PRESENT ●</text>
+    <text x="0" y="67" class="sans" font-size="14.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">Full-Stack Developer</text>
+    <text x="0" y="86" class="sans" font-size="12" fill="#D1FAE5" text-anchor="middle">VMHUB LLP, Noida</text>
+    <text x="0" y="106" class="mono" font-size="10.5" fill="#6EE7B7" text-anchor="middle">Next.js · WebGL · Data Infra</text>
+  </g>
+</svg>

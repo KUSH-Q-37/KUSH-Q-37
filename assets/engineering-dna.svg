@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 250" width="580" height="250" role="img" aria-label="Engineering Capability Profile">
+  <defs>
+    <linearGradient id="dnaBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080B09" />
+      <stop offset="100%" stop-color="#0C140F" />
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#16A34A" />
+      <stop offset="100%" stop-color="#00FF33" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, 'Cascadia Code', Consolas, monospace; }
+    .sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+    @keyframes barPulse {
+      0%, 100% { opacity: 0.92; }
+      50% { opacity: 1; }
+    }
+    .bar { animation: barPulse 2.8s ease-in-out infinite; }
+  </style>
+
+  <rect x="2" y="2" width="576" height="246" rx="14" fill="url(#dnaBg)" stroke="#1E2922" stroke-width="1.5" />
+  <text x="24" y="34" class="mono" font-size="12" font-weight="700" fill="#00FF33" letter-spacing="1.2">// ENGINEERING_STACK_RADAR</text>
+  <text x="556" y="34" class="mono" font-size="11" fill="#71717A" text-anchor="end">4 REPO CLUSTERS</text>
+  <line x1="24" y1="48" x2="556" y2="48" stroke="#18221C" stroke-width="1" />
+
+  <!-- Bar 1 -->
+  <g transform="translate(24, 68)">
+    <text x="0" y="0" class="sans" font-size="13" font-weight="700" fill="#F4F4F5">TypeScript · React · Next.js · WebGL</text>
+    <text x="532" y="0" class="mono" font-size="11.5" fill="#00FF33" text-anchor="end">animations / mindwell / pricetrail</text>
+    <rect x="0" y="10" width="532" height="10" rx="5" fill="#141A16" />
+    <rect x="0" y="10" width="490" height="10" rx="5" fill="url(#barGrad)" class="bar" />
+  </g>
+
+  <!-- Bar 2 -->
+  <g transform="translate(24, 112)">
+    <text x="0" y="0" class="sans" font-size="13" font-weight="700" fill="#F4F4F5">NestJS · Node.js · BullMQ · Docker/CI</text>
+    <text x="532" y="0" class="mono" font-size="11.5" fill="#00FF33" text-anchor="end">pricetrail / WebChats</text>
+    <rect x="0" y="10" width="532" height="10" rx="5" fill="#141A16" />
+    <rect x="0" y="10" width="458" height="10" rx="5" fill="url(#barGrad)" class="bar" />
+  </g>
+
+  <!-- Bar 3 -->
+  <g transform="translate(24, 156)">
+    <text x="0" y="0" class="sans" font-size="13" font-weight="700" fill="#F4F4F5">PostgreSQL · pgvector · Redis · MongoDB</text>
+    <text x="532" y="0" class="mono" font-size="11.5" fill="#00FF33" text-anchor="end">Prisma / Drizzle / PyMongo</text>
+    <rect x="0" y="10" width="532" height="10" rx="5" fill="#141A16" />
+    <rect x="0" y="10" width="445" height="10" rx="5" fill="url(#barGrad)" class="bar" />
+  </g>
+
+  <!-- Bar 4 -->
+  <g transform="translate(24, 200)">
+    <text x="0" y="0" class="sans" font-size="13" font-weight="700" fill="#F4F4F5">Python · NumPy · Pandas · Stats · ML</text>
+    <text x="532" y="0" class="mono" font-size="11.5" fill="#00FF33" text-anchor="end">Data-Science / MindTrack ML</text>
+    <rect x="0" y="10" width="532" height="10" rx="5" fill="#141A16" />
+    <rect x="0" y="10" width="420" height="10" rx="5" fill="url(#barGrad)" class="bar" />
+  </g>
+</svg>

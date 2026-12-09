@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Kush Bhardwaj — Full-Stack Engineer and Data Systems Architect">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070908" />
+      <stop offset="55%" stop-color="#0A0E0C" />
+      <stop offset="100%" stop-color="#06140A" />
+    </linearGradient>
+
+    <radialGradient id="neonAura" cx="72%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#00FF33" stop-opacity="0.18" />
+      <stop offset="55%" stop-color="#00FF33" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#00FF33" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="accentLine" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0">
+      <stop offset="0%" stop-color="#00FF33" stop-opacity="0" />
+      <stop offset="25%" stop-color="#00FF33" stop-opacity="0.95" />
+      <stop offset="75%" stop-color="#22C55E" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#00FF33" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="gridFade" gradientUnits="userSpaceOnUse" x1="0" y1="205" x2="0" y2="340">
+      <stop offset="0%" stop-color="#00FF33" stop-opacity="0" />
+      <stop offset="40%" stop-color="#00FF33" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#00FF33" stop-opacity="0.32" />
+    </linearGradient>
+
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="1196" height="336" rx="18" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+    .sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.85); }
+    }
+    @keyframes caretBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes scanBeam {
+      0% { stroke-dashoffset: 1200; }
+      100% { stroke-dashoffset: -1200; }
+    }
+    @keyframes orbitSpin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    .pulse { transform-origin: center; transform-box: fill-box; animation: pulseDot 2.2s ease-in-out infinite; }
+    .caret { animation: caretBlink 1.1s step-end infinite; }
+    .beam { stroke-dasharray: 180 1020; animation: scanBeam 6s linear infinite; }
+    .orbit { transform-origin: 990px 170px; animation: orbitSpin 36s linear infinite; }
+  </style>
+
+  <!-- Frame -->
+  <rect x="2" y="2" width="1196" height="336" rx="18" fill="url(#bgGrad)" stroke="#1E2922" stroke-width="1.5" />
+
+  <g clip-path="url(#cardClip)">
+    <rect x="2" y="2" width="1196" height="336" fill="url(#neonAura)" />
+
+    <!-- Subtle Three.js inspired wireframe horizon grid -->
+    <g stroke="url(#gridFade)" stroke-width="0.9" fill="none" opacity="0.55">
+      <!-- Horizontal terrain lines -->
+      <line x1="0" y1="225" x2="1200" y2="225" />
+      <line x1="0" y1="246" x2="1200" y2="246" />
+      <line x1="0" y1="272" x2="1200" y2="272" />
+      <line x1="0" y1="304" x2="1200" y2="304" />
+      <!-- Perspective meridians -->
+      <line x1="600" y1="205" x2="40" y2="340" />
+      <line x1="600" y1="205" x2="190" y2="340" />
+      <line x1="600" y1="205" x2="340" y2="340" />
+      <line x1="600" y1="205" x2="475" y2="340" />
+      <line x1="600" y1="205" x2="600" y2="340" />
+      <line x1="600" y1="205" x2="725" y2="340" />
+      <line x1="600" y1="205" x2="860" y2="340" />
+      <line x1="600" y1="205" x2="1010" y2="340" />
+      <line x1="600" y1="205" x2="1160" y2="340" />
+    </g>
+
+    <!-- Decorative Rotating Geometric Wireframe on Right (homage to portfolio WebGL icosahedron) -->
+    <g class="orbit" opacity="0.22" stroke="#00FF33" fill="none" stroke-width="1.2">
+      <polygon points="990,72 1075,121 1075,219 990,268 905,219 905,121" />
+      <polygon points="990,94 1055,132 1055,208 990,246 925,208 925,132" />
+      <line x1="990" y1="72" x2="990" y2="268" />
+      <line x1="905" y1="121" x2="1075" y2="219" />
+      <line x1="1075" y1="121" x2="905" y2="219" />
+    </g>
+
+    <!-- Top glowing scanline -->
+    <line x1="0" y1="2.5" x2="1200" y2="2.5" stroke="url(#accentLine)" stroke-width="2" />
+    <line x1="0" y1="2.5" x2="1200" y2="2.5" stroke="#00FF33" stroke-width="2.5" class="beam" filter="url(#glow)" />
+
+    <!-- HUD Corner Brackets -->
+    <g stroke="#00FF33" stroke-width="2" fill="none" opacity="0.9">
+      <path d="M 18 36 L 18 18 L 36 18" />
+      <path d="M 1164 18 L 1182 18 L 1182 36" />
+      <path d="M 18 304 L 18 322 L 36 322" />
+      <path d="M 1164 322 L 1182 322 L 1182 304" />
+    </g>
+
+    <!-- Top Brand & Status Row -->
+    <text x="48" y="62" class="mono" font-size="16" font-weight="700" letter-spacing="2">
+      <tspan fill="#71717A">&lt;</tspan><tspan fill="#FFFFFF">KUSH</tspan><tspan fill="#00FF33">/DEV</tspan><tspan fill="#71717A">&gt;</tspan>
+    </text>
+
+    <!-- Live Status Pill -->
+    <g transform="translate(215, 42)">
+      <rect x="0" y="0" width="298" height="28" rx="14" fill="#0D1810" stroke="#00FF33" stroke-opacity="0.4" stroke-width="1" />
+      <circle cx="18" cy="14" r="4.5" fill="#00FF33" class="pulse" filter="url(#glow)" />
+      <text x="32" y="18.5" class="mono" font-size="11.5" font-weight="600" fill="#A7F3D0" letter-spacing="0.8">SHIPPING @ VMHUB LLP · NOIDA</text>
+    </g>
+
+    <!-- Hero Title & Role -->
+    <text x="48" y="138" class="sans" font-size="56" font-weight="800" fill="#FFFFFF" letter-spacing="-1.2">
+      Kush <tspan fill="#00FF33">Bhardwaj</tspan>
+    </text>
+
+    <text x="48" y="180" class="sans" font-size="21" font-weight="500" fill="#D4D4D8">
+      Full-Stack Developer &amp; Data Systems Engineer
+    </text>
+
+    <text x="48" y="213" class="mono" font-size="13.2" fill="#9CA3AF" letter-spacing="0.2">
+      Next.js · TypeScript · NestJS · PostgreSQL + pgvector · Python ML
+    </text>
+
+    <!-- Key Highlights Chips -->
+    <g transform="translate(48, 245)">
+      <rect x="0" y="0" width="198" height="44" rx="8" fill="#0D110F" stroke="#27272A" stroke-width="1" />
+      <text x="14" y="18" class="mono" font-size="10.5" fill="#71717A">CURRENT ROLE</text>
+      <text x="14" y="35" class="sans" font-size="13.5" font-weight="700" fill="#F4F4F5">Full-Stack @ VMHUB LLP</text>
+
+      <rect x="212" y="0" width="184" height="44" rx="8" fill="#0D110F" stroke="#27272A" stroke-width="1" />
+      <text x="226" y="18" class="mono" font-size="10.5" fill="#71717A">EDUCATION</text>
+      <text x="226" y="35" class="sans" font-size="13.5" font-weight="700" fill="#F4F4F5">B.Tech CS · GLA '26</text>
+
+      <rect x="410" y="0" width="186" height="44" rx="8" fill="#0D110F" stroke="#27272A" stroke-width="1" />
+      <text x="424" y="18" class="mono" font-size="10.5" fill="#71717A">DEPLOYED</text>
+      <text x="424" y="35" class="sans" font-size="13.5" font-weight="700" fill="#00FF33">4 Live Production Apps</text>
+    </g>
+
+    <!-- Right-side Terminal Telemetry Box -->
+    <g transform="translate(760, 56)">
+      <rect x="0" y="0" width="392" height="234" rx="12" fill="#090D0B" fill-opacity="0.92" stroke="#1E3A28" stroke-width="1.2" />
+      <!-- Window controls -->
+      <circle cx="20" cy="18" r="4.5" fill="#EF4444" opacity="0.8" />
+      <circle cx="36" cy="18" r="4.5" fill="#F59E0B" opacity="0.8" />
+      <circle cx="52" cy="18" r="4.5" fill="#00FF33" opacity="0.9" />
+      <text x="372" y="21.5" class="mono" font-size="11" fill="#52525B" text-anchor="end">kush-profile.ts</text>
+      <line x1="0" y1="34" x2="392" y2="34" stroke="#18221C" stroke-width="1" />
+
+      <g class="mono" font-size="12.5">
+        <text x="18" y="60" fill="#00FF33">$ whoami</text>
+        <text x="18" y="80" fill="#E4E4E7">kush.bhardwaj // @KUSH-Q-37</text>
+
+        <text x="18" y="108" fill="#00FF33">$ focus --2026</text>
+        <text x="18" y="128" fill="#A1A1AA">["Next.js / WebGL", "NestJS Monorepos",</text>
+        <text x="18" y="146" fill="#A1A1AA"> "pgvector Search", "Python ML Pipelines"]</text>
+
+        <text x="18" y="174" fill="#00FF33">$ curl -I *.vercel.app</text>
+        <text x="18" y="194" fill="#86EFAC">✓ pricetrail · mindtrack · portfolio [200]</text>
+
+        <text x="18" y="218" fill="#00FF33">&gt; ready_to_collaborate()</text>
+        <rect x="206" y="207" width="8" height="14" fill="#00FF33" class="caret" />
+      </g>
+    </g>
+  </g>
+</svg>
