@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 76" width="1200" height="76" role="img" aria-label="Editorial Profile Colophon (dark)">
+  <style>
+    .serif { font-family: Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, 'Times New Roman', serif; }
+    .sans  { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono  { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
+</style>
+  <rect x="2" y="2" width="1196" height="72" rx="12" fill="#0F1218" stroke="#262D3B" stroke-width="1.2" />
+  <line x1="48" y1="24" x2="548" y2="24" stroke="#1E2430" stroke-width="1" />
+  <line x1="652" y1="24" x2="1152" y2="24" stroke="#1E2430" stroke-width="1" />
+  <polygon points="600,16 608,24 600,32 592,24" fill="none" stroke="#F59E0B" stroke-width="1.4" />
+  <text x="600" y="52" class="serif" font-size="13.5" font-style="italic" fill="#D6D3CD" text-anchor="middle" letter-spacing="0.4">
+    Craftsmanship over noise · Designed independently from my live portfolio · Noida &amp; Mathura
+  </text>
+</svg>
