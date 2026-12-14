@@ -1,21 +1,21 @@
 {
-  "last_updated_ist": "2026-12-14 12:48 IST",
+  "last_updated_ist": "2026-12-14 12:53 IST",
   "accounts": {
     "KUSH-Q-37": {
       "public_repos": 12,
-      "followers": 1
+      "followers": 2
     },
     "Kush514": {
       "public_repos": 2,
       "followers": 0
     },
     "kushvmone1": {
-      "public_repos": null,
-      "followers": null
+      "public_repos": 0,
+      "followers": 0
     },
     "monikavmone": {
-      "public_repos": null,
-      "followers": null
+      "public_repos": 0,
+      "followers": 0
     }
   },
   "deployments": [
