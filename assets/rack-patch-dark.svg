@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 184" width="1200" height="184" role="img" aria-label="Modular Stack Patchboard (dark)">
+  <style>
+    .sans { font-family: 'Helvetica Neue', Helvetica, Arial, system-ui, sans-serif; }
+.mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
+
+    @keyframes sigPulse { to { stroke-dashoffset: -40; } }
+    .sig { stroke-dasharray: 8 12; animation: sigPulse 1.6s linear infinite; }
+  </style>
+  <rect x="2" y="2" width="1196" height="180" rx="18" fill="#111214" stroke="#2E323A" stroke-width="1.5"/>
+  <circle cx="18" cy="18" r="5" fill="#3A3E47" stroke="#2E323A" stroke-width="0.8"/><line x1="15" y1="16" x2="21" y2="20" stroke="#111214" stroke-width="1.2" stroke-linecap="round"/><circle cx="1182" cy="18" r="5" fill="#3A3E47" stroke="#2E323A" stroke-width="0.8"/><line x1="1179" y1="16" x2="1185" y2="20" stroke="#111214" stroke-width="1.2" stroke-linecap="round"/><circle cx="18" cy="166" r="5" fill="#3A3E47" stroke="#2E323A" stroke-width="0.8"/><line x1="15" y1="164" x2="21" y2="168" stroke="#111214" stroke-width="1.2" stroke-linecap="round"/><circle cx="1182" cy="166" r="5" fill="#3A3E47" stroke="#2E323A" stroke-width="0.8"/><line x1="1179" y1="164" x2="1185" y2="168" stroke="#111214" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- Catenary Patch Cables -->
+  <path d="M 165 110 C 215 170, 405 170, 455 110" fill="none" stroke="#FF6230" stroke-width="4" stroke-linecap="round" opacity="0.88"/>
+  <path d="M 455 110 C 505 168, 695 168, 745 110" fill="none" stroke="#22C55E" stroke-width="4" stroke-linecap="round" opacity="0.88"/>
+  <path d="M 745 110 C 795 168, 985 168, 1035 110" fill="none" stroke="#FBBF24" stroke-width="4" stroke-linecap="round" opacity="0.88"/>
+  <!-- Animated Signal Pulse Overlay -->
+  <path d="M 165 110 C 215 170, 405 170, 455 110" fill="none" stroke="#FFFFFF" stroke-width="2" class="sig" opacity="0.7"/>
+  <path d="M 455 110 C 505 168, 695 168, 745 110" fill="none" stroke="#FFFFFF" stroke-width="2" class="sig" opacity="0.7"/>
+  <path d="M 745 110 C 795 168, 985 168, 1035 110" fill="none" stroke="#FFFFFF" stroke-width="2" class="sig" opacity="0.7"/>
+  <rect x="70" y="38" width="190" height="72" rx="12" fill="#1A1C20" stroke="#2E323A" stroke-width="1.3"/><circle cx="165" cy="110" r="10" fill="#0D0E10" stroke="#60A5FA" stroke-width="3"/><circle cx="165" cy="110" r="3.5" fill="#60A5FA"/><text x="165" y="68" class="sans" font-size="18" font-weight="800" fill="#F3F2EF" text-anchor="middle">UI</text><text x="165" y="89" class="mono" font-size="10.5" fill="#7C7F87" text-anchor="middle">NEXT · THREE</text><rect x="360" y="38" width="190" height="72" rx="12" fill="#1A1C20" stroke="#2E323A" stroke-width="1.3"/><circle cx="455" cy="110" r="10" fill="#0D0E10" stroke="#FF6230" stroke-width="3"/><circle cx="455" cy="110" r="3.5" fill="#FF6230"/><text x="455" y="68" class="sans" font-size="18" font-weight="800" fill="#F3F2EF" text-anchor="middle">API</text><text x="455" y="89" class="mono" font-size="10.5" fill="#7C7F87" text-anchor="middle">NEST · FLASK</text><rect x="650" y="38" width="190" height="72" rx="12" fill="#1A1C20" stroke="#2E323A" stroke-width="1.3"/><circle cx="745" cy="110" r="10" fill="#0D0E10" stroke="#22C55E" stroke-width="3"/><circle cx="745" cy="110" r="3.5" fill="#22C55E"/><text x="745" y="68" class="sans" font-size="18" font-weight="800" fill="#F3F2EF" text-anchor="middle">DB</text><text x="745" y="89" class="mono" font-size="10.5" fill="#7C7F87" text-anchor="middle">PG · REDIS</text><rect x="940" y="38" width="190" height="72" rx="12" fill="#1A1C20" stroke="#2E323A" stroke-width="1.3"/><circle cx="1035" cy="110" r="10" fill="#0D0E10" stroke="#FBBF24" stroke-width="3"/><circle cx="1035" cy="110" r="3.5" fill="#FBBF24"/><text x="1035" y="68" class="sans" font-size="18" font-weight="800" fill="#F3F2EF" text-anchor="middle">ML</text><text x="1035" y="89" class="mono" font-size="10.5" fill="#7C7F87" text-anchor="middle">ONNX · SCIPY</text>
+</svg>

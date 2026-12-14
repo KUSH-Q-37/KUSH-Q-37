@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="KB-26 Kush Bhardwaj Hardware Faceplate (dark)">
+  <style>
+    .sans { font-family: 'Helvetica Neue', Helvetica, Arial, system-ui, sans-serif; }
+.mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
+
+    @keyframes knobTurn {
+      0%,100% { transform: rotate(-42deg); }
+      50% { transform: rotate(48deg); }
+    }
+    @keyframes ledBlink { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes eqBeat {
+      0%,100% { transform: scaleY(0.75); }
+      50% { transform: scaleY(1); }
+    }
+    .knob { transform-origin: 760px 98px; animation: knobTurn 7s ease-in-out infinite; }
+    .led { animation: ledBlink 2.2s ease-in-out infinite; }
+    .eq { transform-box: fill-box; transform-origin: bottom center; animation: eqBeat 1.8s ease-in-out infinite; }
+    .eq1 { animation-delay: 0.25s; } .eq2 { animation-delay: 0.5s; }
+    .eq3 { animation-delay: 0.15s; } .eq4 { animation-delay: 0.7s; }
+    .eq5 { animation-delay: 0.4s; }  .eq6 { animation-delay: 0.6s; }
+  </style>
+  <rect x="2" y="2" width="1196" height="316" rx="22" fill="#111214" stroke="#2E323A" stroke-width="1.8"/>
+  <circle cx="20" cy="20" r="5" fill="#3A3E47" stroke="#2E323A" stroke-width="0.8"/><line x1="17" y1="18" x2="23" y2="22" stroke="#111214" stroke-width="1.2" stroke-linecap="round"/><circle cx="1180" cy="20" r="5" fill="#3A3E47" stroke="#2E323A" stroke-width="0.8"/><line x1="1177" y1="18" x2="1183" y2="22" stroke="#111214" stroke-width="1.2" stroke-linecap="round"/><circle cx="20" cy="300" r="5" fill="#3A3E47" stroke="#2E323A" stroke-width="0.8"/><line x1="17" y1="298" x2="23" y2="302" stroke="#111214" stroke-width="1.2" stroke-linecap="round"/><circle cx="1180" cy="300" r="5" fill="#3A3E47" stroke="#2E323A" stroke-width="0.8"/><line x1="1177" y1="298" x2="1183" y2="302" stroke="#111214" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- Top Stamped Model Bar -->
+  <rect x="46" y="34" width="84" height="28" rx="6" fill="#FF6230"/>
+  <text x="88" y="53" class="mono" font-size="13" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">KB–26</text>
+
+  <rect x="144" y="34" width="174" height="28" rx="14" fill="#1A1C20" stroke="#2E323A" stroke-width="1"/>
+  <circle cx="161" cy="48" r="4.5" fill="#22C55E" class="led"/>
+  <text x="174" y="52.5" class="mono" font-size="10.5" font-weight="700" fill="#B4B6BC" letter-spacing="0.8">VMHUB · NOIDA</text>
+
+  <text x="46" y="154" class="sans" font-size="76" font-weight="800" fill="#F3F2EF" letter-spacing="-3">Kush Bhardwaj</text>
+  <text x="48" y="196" class="mono" font-size="14" font-weight="700" fill="#7C7F87" letter-spacing="2.4">FRONTEND · FULL-STACK · WEBGL</text>
+
+  <!-- Tactile Lower Control Strip -->
+  <g transform="translate(46, 228)">
+    <rect x="0" y="0" width="204" height="50" rx="10" fill="#1A1C20" stroke="#2E323A" stroke-width="1.2"/>
+    <text x="16" y="20" class="mono" font-size="9.5" font-weight="700" fill="#7C7F87">MODE</text>
+    <text x="16" y="38" class="sans" font-size="14" font-weight="800" fill="#F3F2EF">DARK CHASSIS</text>
+
+    <rect x="218" y="0" width="204" height="50" rx="10" fill="#1A1C20" stroke="#2E323A" stroke-width="1.2"/>
+    <text x="234" y="20" class="mono" font-size="9.5" font-weight="700" fill="#7C7F87">UNITS</text>
+    <text x="234" y="38" class="sans" font-size="14" font-weight="800" fill="#FF6230">4 LIVE APPS</text>
+
+    <rect x="436" y="0" width="204" height="50" rx="10" fill="#1A1C20" stroke="#2E323A" stroke-width="1.2"/>
+    <text x="452" y="20" class="mono" font-size="9.5" font-weight="700" fill="#7C7F87">DEGREE</text>
+    <text x="452" y="38" class="sans" font-size="14" font-weight="800" fill="#F3F2EF">B.TECH CS &apos;26</text>
+  </g>
+
+  <!-- Right Instrument Panel -->
+  <rect x="698" y="34" width="456" height="244" rx="16" fill="#1A1C20" stroke="#2E323A" stroke-width="1.3"/>
+  <!-- Rotary Dial -->
+  <circle cx="760" cy="98" r="42" fill="#0D0E10" stroke="#2E323A" stroke-width="1.5"/>
+  <circle cx="760" cy="98" r="32" fill="#111214" stroke="#2E323A" stroke-width="1"/>
+  <g class="knob">
+    <rect x="757.5" y="69" width="5" height="16" rx="2.5" fill="#FF6230"/>
+  </g>
+  <text x="760" y="160" class="mono" font-size="10" font-weight="700" fill="#7C7F87" text-anchor="middle">MOTION</text>
+
+  <!-- Speaker Grille -->
+  <circle cx="852" cy="56" r="2.2" fill="#2E323A"/><circle cx="866" cy="56" r="2.2" fill="#2E323A"/><circle cx="880" cy="56" r="2.2" fill="#2E323A"/><circle cx="894" cy="56" r="2.2" fill="#2E323A"/><circle cx="908" cy="56" r="2.2" fill="#2E323A"/><circle cx="922" cy="56" r="2.2" fill="#2E323A"/><circle cx="936" cy="56" r="2.2" fill="#2E323A"/><circle cx="950" cy="56" r="2.2" fill="#2E323A"/><circle cx="964" cy="56" r="2.2" fill="#2E323A"/><circle cx="852" cy="70" r="2.2" fill="#2E323A"/><circle cx="866" cy="70" r="2.2" fill="#2E323A"/><circle cx="880" cy="70" r="2.2" fill="#2E323A"/><circle cx="894" cy="70" r="2.2" fill="#2E323A"/><circle cx="908" cy="70" r="2.2" fill="#2E323A"/><circle cx="922" cy="70" r="2.2" fill="#2E323A"/><circle cx="936" cy="70" r="2.2" fill="#2E323A"/><circle cx="950" cy="70" r="2.2" fill="#2E323A"/><circle cx="964" cy="70" r="2.2" fill="#2E323A"/><circle cx="852" cy="84" r="2.2" fill="#2E323A"/><circle cx="866" cy="84" r="2.2" fill="#2E323A"/><circle cx="880" cy="84" r="2.2" fill="#2E323A"/><circle cx="894" cy="84" r="2.2" fill="#2E323A"/><circle cx="908" cy="84" r="2.2" fill="#2E323A"/><circle cx="922" cy="84" r="2.2" fill="#2E323A"/><circle cx="936" cy="84" r="2.2" fill="#2E323A"/><circle cx="950" cy="84" r="2.2" fill="#2E323A"/><circle cx="964" cy="84" r="2.2" fill="#2E323A"/><circle cx="852" cy="98" r="2.2" fill="#2E323A"/><circle cx="866" cy="98" r="2.2" fill="#2E323A"/><circle cx="880" cy="98" r="2.2" fill="#2E323A"/><circle cx="894" cy="98" r="2.2" fill="#2E323A"/><circle cx="908" cy="98" r="2.2" fill="#2E323A"/><circle cx="922" cy="98" r="2.2" fill="#2E323A"/><circle cx="936" cy="98" r="2.2" fill="#2E323A"/><circle cx="950" cy="98" r="2.2" fill="#2E323A"/><circle cx="964" cy="98" r="2.2" fill="#2E323A"/><circle cx="852" cy="112" r="2.2" fill="#2E323A"/><circle cx="866" cy="112" r="2.2" fill="#2E323A"/><circle cx="880" cy="112" r="2.2" fill="#2E323A"/><circle cx="894" cy="112" r="2.2" fill="#2E323A"/><circle cx="908" cy="112" r="2.2" fill="#2E323A"/><circle cx="922" cy="112" r="2.2" fill="#2E323A"/><circle cx="936" cy="112" r="2.2" fill="#2E323A"/><circle cx="950" cy="112" r="2.2" fill="#2E323A"/><circle cx="964" cy="112" r="2.2" fill="#2E323A"/><circle cx="852" cy="126" r="2.2" fill="#2E323A"/><circle cx="866" cy="126" r="2.2" fill="#2E323A"/><circle cx="880" cy="126" r="2.2" fill="#2E323A"/><circle cx="894" cy="126" r="2.2" fill="#2E323A"/><circle cx="908" cy="126" r="2.2" fill="#2E323A"/><circle cx="922" cy="126" r="2.2" fill="#2E323A"/><circle cx="936" cy="126" r="2.2" fill="#2E323A"/><circle cx="950" cy="126" r="2.2" fill="#2E323A"/><circle cx="964" cy="126" r="2.2" fill="#2E323A"/>
+  <text x="908" y="160" class="mono" font-size="10" font-weight="700" fill="#7C7F87" text-anchor="middle">SPEAKER</text>
+
+  <!-- EQ Signal Bars -->
+  <rect x="1018" y="52" width="10" height="82" rx="3" fill="#0D0E10"/><rect x="1018" y="96" width="10" height="38" rx="3" fill="#22C55E" class="eq eq0"/><rect x="1034" y="52" width="10" height="82" rx="3" fill="#0D0E10"/><rect x="1034" y="72" width="10" height="62" rx="3" fill="#22C55E" class="eq eq1"/><rect x="1050" y="52" width="10" height="82" rx="3" fill="#0D0E10"/><rect x="1050" y="84" width="10" height="50" rx="3" fill="#22C55E" class="eq eq2"/><rect x="1066" y="52" width="10" height="82" rx="3" fill="#0D0E10"/><rect x="1066" y="60" width="10" height="74" rx="3" fill="#FF6230" class="eq eq3"/><rect x="1082" y="52" width="10" height="82" rx="3" fill="#0D0E10"/><rect x="1082" y="76" width="10" height="58" rx="3" fill="#22C55E" class="eq eq4"/><rect x="1098" y="52" width="10" height="82" rx="3" fill="#0D0E10"/><rect x="1098" y="92" width="10" height="42" rx="3" fill="#22C55E" class="eq eq5"/><rect x="1114" y="52" width="10" height="82" rx="3" fill="#0D0E10"/><rect x="1114" y="68" width="10" height="66" rx="3" fill="#FF6230" class="eq eq6"/>
+  <text x="1072" y="160" class="mono" font-size="10" font-weight="700" fill="#7C7F87" text-anchor="middle">SIGNAL</text>
+
+  <!-- Recessed LCD Status Screen -->
+  <rect x="720" y="182" width="412" height="74" rx="10" fill="#0D0E10" stroke="#2E323A" stroke-width="1"/>
+  <text x="740" y="210" class="mono" font-size="11.5" font-weight="700" fill="#22C55E">● SYS OK</text>
+  <text x="1112" y="210" class="mono" font-size="11.5" font-weight="700" fill="#7C7F87" text-anchor="end">60 FPS</text>
+  <text x="740" y="236" class="mono" font-size="13.5" font-weight="700" fill="#F3F2EF">TS · NEXT · NEST · PGVECTOR · PY</text>
+</svg>

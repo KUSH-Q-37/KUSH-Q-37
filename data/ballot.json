@@ -1,0 +1,7 @@
+{
+  "options": [
+    { "id": "A", "label": "CLI DECK", "sub": "TUI Monitor", "votes": 1 },
+    { "id": "B", "label": "WEBGPU LAB", "sub": "WGSL Shaders", "votes": 1 },
+    { "id": "C", "label": "RAG COPILOT", "sub": "pgvector PDF", "votes": 1 }
+  ]
+}
