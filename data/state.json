@@ -1,0 +1,74 @@
+{
+  "last_updated_ist": "2026-12-14 12:48 IST",
+  "accounts": {
+    "KUSH-Q-37": {
+      "public_repos": 12,
+      "followers": 1
+    },
+    "Kush514": {
+      "public_repos": 2,
+      "followers": 0
+    },
+    "kushvmone1": {
+      "public_repos": null,
+      "followers": null
+    },
+    "monikavmone": {
+      "public_repos": null,
+      "followers": null
+    }
+  },
+  "deployments": [
+    {
+      "line": "L2",
+      "name": "PRICETRAIL",
+      "host": "pricetrail-tau.vercel.app",
+      "url": "https://pricetrail-tau.vercel.app",
+      "status": 200
+    },
+    {
+      "line": "L4",
+      "name": "MINDTRACK",
+      "host": "mindtrack-eight-theta.vercel.app",
+      "url": "https://mindtrack-eight-theta.vercel.app",
+      "status": 200
+    },
+    {
+      "line": "L3",
+      "name": "3D PORTFOLIO",
+      "host": "kush-bhardwaj.vercel.app",
+      "url": "https://kush-bhardwaj.vercel.app/",
+      "status": 200
+    },
+    {
+      "line": "L3",
+      "name": "PORTFOLIO v1",
+      "host": "portfolio-wine-delta-35.vercel.app",
+      "url": "https://portfolio-wine-delta-35.vercel.app",
+      "status": 200
+    }
+  ],
+  "poll": {
+    "question": "What should I build & open-source next weekend?",
+    "options": [
+      {
+        "id": "A",
+        "title": "CLI Transit Status TUI",
+        "meta": "Terminal uptime board",
+        "votes": 1
+      },
+      {
+        "id": "B",
+        "title": "WebGPU Shader Lab",
+        "meta": "Next.js + WGSL playground",
+        "votes": 1
+      },
+      {
+        "id": "C",
+        "title": "Local RAG Study Copilot",
+        "meta": "Python + pgvector PDF Q&A",
+        "votes": 1
+      }
+    ]
+  }
+}
